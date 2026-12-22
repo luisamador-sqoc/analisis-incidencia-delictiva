@@ -2,6 +2,34 @@
 
 Scripts en R (y un notebook en Python) para limpiar, unir y explorar datos públicos de incidencia delictiva: SESNSP, FGJ CDMX y CONAPO. Varios preparan las bases que alimentan tableros de Tableau.
 
+## Qué vas a encontrar
+
+En México, los datos abiertos de incidencia delictiva vienen de varias instituciones, en formatos distintos y con los meses repartidos en columnas. Este repositorio reúne scripts que resuelven ese trabajo previo y algunos análisis hechos con esas bases.
+
+- **Preparar bases para tableros** (`tableros/`): pasar los meses de columnas a filas, armar fechas, unir la población de CONAPO y exportar un archivo listo para Tableau.
+- **Responder preguntas concretas** (`analisis/`): ¿coinciden las cifras del SESNSP con las de la fiscalía local?, ¿siguen las denuncias la ley de Benford?, ¿cómo se comparan los delitos estatales y federales por cada 100 mil habitantes?
+
+## Para quién es
+
+Para estudiantes, periodistas, analistas y organizaciones que trabajan con datos de seguridad en México y buscan un punto de partida. Ayuda conocer lo básico de R y `dplyr`.
+
+## Por dónde empezar
+
+1. [fuero_comun_estatal_delitos.R](tableros/fuero_comun_estatal_delitos.R): el flujo completo, de la base oficial a un archivo para Tableau.
+2. [correlacion_delitos.R](analisis/correlacion_delitos.R): cómo calcular tasas y unir fuero común y federal.
+3. [ley_de_benford.R](analisis/ley_de_benford.R): un ejercicio corto para explorar la calidad de los datos.
+
+## Fuentes de datos
+
+| Fuente | Qué aporta |
+|---|---|
+| [SESNSP](https://www.gob.mx/sesnsp) | Delitos y víctimas del fuero común, e incidencia del fuero federal |
+| [Datos abiertos de la CDMX](https://datos.cdmx.gob.mx) | Carpetas de investigación y víctimas de la FGJ CDMX |
+| [CONAPO](https://www.gob.mx/conapo) | Proyecciones de población para calcular tasas |
+| [LAPOP](https://www.vanderbilt.edu/lapop/) | Encuesta sobre confianza en las instituciones |
+
+Las bases no están incluidas: descárgalas de su fuente. Los delitos denunciados no son todos los delitos que ocurren, así que conviene interpretar los resultados con esa cautela.
+
 ## Contenido
 
 ### `tableros/`
