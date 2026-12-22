@@ -80,3 +80,7 @@ pip install -r requirements.txt
 - `analisis/ley_de_benford.R`: Los totales de los porcentajes están escritos a mano para la base de julio de 2020.
 - `analisis/lapop_confianza_juicios.R`: Usa %>% y group_by() sin cargar dplyr.
 - `analisis/homicidios_iztapalapa.ipynb`: Se guarda sin resultados de celdas.
+
+## Licencia
+
+[MIT](LICENSE): puedes usar, adaptar y compartir este código, siempre que conserves el aviso de autoría. Los datos de terceros siguen las condiciones de su fuente.
